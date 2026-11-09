@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open UseWell</title>
+<style>
+  body { margin: 0; font-family: -apple-system, system-ui, sans-serif; background: #F3F2ED; color: #1f2a1f; }
+  main { max-width: 420px; margin: 0 auto; padding: 48px 20px; text-align: center; }
+  h1 { font-size: 24px; margin: 0 0 12px; }
+  p { font-size: 16px; line-height: 1.5; color: #4a544a; }
+  a.button { display: block; margin: 24px 0 12px; padding: 14px; border-radius: 12px; background: #2f5d3a; color: #fff; font-weight: 700; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Back to the kitchen</h1>
+  <a class="button" href="usewell://">Open UseWell</a>
+  <p>On a computer? Open UseWell on your phone and sign in there.</p>
+</main>
+<script>
+  // Wix only links to https pages, so its button lands here and this opens the app.
+  location.href = 'usewell://';
+</script>
+</body>
+</html>
